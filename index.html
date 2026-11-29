@@ -530,7 +530,7 @@ const ADMIN_PW = 'jp_ranking';
 const CLAN_NAME = 'X－LAWS';
 // ===== 自動更新チェック =====
 // index.html を更新したら APP_VERSION も必ず変更すること（ホーム画面アプリの古いキャッシュ検知用）
-const APP_VERSION = '20261122-3';
+const APP_VERSION = '20261129-1';
 async function checkUpdate() {
   try {
     const res = await fetch('./index.html?t=' + Date.now(), { cache: 'no-store' });
@@ -563,8 +563,9 @@ const PLAYER_ALIASES = {
  "venivini": ["cicatriz"],
  "トリッシュー": ["ミースータァ"],
  "ミースータァ": ["トリッシュー"],
- "ゴールを狙え": ["イクイ"],
- "イクイ": ["ゴールを狙え"],
+ "ゴールを狙え": ["イクイ", "金沢旅行イク"],
+ "イクイ": ["ゴールを狙え", "金沢旅行イク"],
+ "金沢旅行イク": ["イクイ", "ゴールを狙え"],
  "ysho": ["しょー85"],
  "しょー85": ["ysho"]
 };
